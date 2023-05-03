@@ -33,7 +33,7 @@ git pull
 
 ### Naming conventions
 
-- Start name of the branch with `bugfix-`, `feat-`, or `chore`- to indicate the reason behind new branch
+- Start name of the branch with `fix-`, `feat-`, or `chore`- to indicate the reason behind new branch
 - Separate words with hyphen (`-`)
 
 #### Examples
@@ -68,6 +68,12 @@ docker compose up --build
 ```
 
 The flag `--build` rebuilds the application if needed and starts the containerized applications for frontend and backend.
+
+To stop the application running with `docker compose`, run
+
+```sh
+docker compose down
+``` 
 
 ### Running only frontend or backend
 
@@ -106,7 +112,7 @@ cd backend
 python -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
-python wsgi.py
+python tmc_coach.py
 ```
 
 # References
